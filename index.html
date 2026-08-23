@@ -1,1 +1,597 @@
-# Fri
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>🌅 Good Morning Shin Shin 🤍</title>
+
+<style>
+*{box-sizing:border-box}
+
+html,body{
+    margin:0;
+    width:100%;
+    min-height:100%;
+}
+
+body{
+    min-height:100vh;
+    overflow:auto;
+    font-family:Arial,"Myanmar Text",sans-serif;
+    color:white;
+
+    background:
+    radial-gradient(circle at 50% 0%,
+    #ffd98a 0%,
+    #f6a6a6 30%,
+    #8d8bd5 65%,
+    #27254d 100%);
+
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+}
+
+.sun{
+    position:fixed;
+    top:45px;
+    right:9%;
+    width:78px;
+    height:78px;
+    background:#fff4b0;
+    border-radius:50%;
+
+    box-shadow:
+    0 0 20px #fff4b0,
+    0 0 50px rgba(255,210,120,.7),
+    0 0 90px rgba(255,180,150,.35);
+
+    z-index:1;
+}
+
+.cloud{
+    position:fixed;
+    color:rgba(255,255,255,.65);
+    font-size:38px;
+    z-index:1;
+    animation:cloudMove 12s ease-in-out infinite alternate;
+}
+
+.cloud1{
+    top:18%;
+    left:4%;
+}
+
+.cloud2{
+    top:34%;
+    right:3%;
+    font-size:30px;
+    animation-duration:16s;
+}
+
+@keyframes cloudMove{
+    from{transform:translateX(-10px)}
+    to{transform:translateX(25px)}
+}
+
+.container{
+    width:94%;
+    max-width:520px;
+    padding:100px 8px 45px;
+    text-align:center;
+    position:relative;
+    z-index:5;
+}
+
+.page{
+    animation:pageIn .65s ease;
+}
+
+.hidden{
+    display:none;
+}
+
+@keyframes pageIn{
+    from{
+        opacity:0;
+        transform:translateY(20px) scale(.97);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0) scale(1);
+    }
+}
+
+.icon{
+    font-size:48px;
+    margin-bottom:8px;
+    animation:iconFloat 2.5s infinite;
+    filter:drop-shadow(0 0 12px rgba(255,230,180,.8));
+}
+
+@keyframes iconFloat{
+    0%,100%{transform:translateY(0)}
+    50%{transform:translateY(-8px) scale(1.06)}
+}
+
+h1{
+    font-size:clamp(26px,8vw,40px);
+    margin:8px 0 20px;
+    color:#fffaff;
+
+    text-shadow:
+    0 0 10px #fff0c7,
+    0 0 25px #e9a8b7,
+    0 0 45px #8c82d8;
+}
+
+h2{
+    font-size:clamp(21px,7vw,30px);
+    margin:8px 0 20px;
+    color:#fffaff;
+
+    text-shadow:
+    0 0 10px #fff0c7,
+    0 0 25px #d8a7d8;
+}
+
+.message,
+.poem{
+    font-family:"Myanmar Text",Arial,sans-serif;
+    font-size:17px;
+    line-height:1.95;
+    color:#fffaff;
+
+    text-shadow:
+    0 0 8px rgba(255,230,220,.7);
+
+    background:rgba(45,30,70,.25);
+    border-radius:22px;
+    padding:18px 14px;
+
+    backdrop-filter:blur(5px);
+}
+
+.poem span{
+    display:block;
+    margin:6px 0;
+}
+
+.highlight{
+    color:#fff0c9;
+    font-weight:bold;
+}
+
+button{
+    margin-top:20px;
+    padding:12px 25px;
+    border:0;
+    border-radius:30px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #e8a36d,
+        #d98cb5,
+        #9385df
+    );
+
+    color:white;
+    font-size:15px;
+    font-weight:bold;
+
+    box-shadow:
+    0 0 18px rgba(240,180,140,.7),
+    0 0 35px rgba(220,150,220,.3);
+
+    cursor:pointer;
+}
+
+button:active{
+    transform:scale(.94);
+}
+
+.floating{
+    position:fixed;
+    bottom:-30px;
+    pointer-events:none;
+    color:white;
+    z-index:2;
+
+    animation:rise linear forwards;
+
+    text-shadow:
+    0 0 6px white,
+    0 0 15px rgba(255,220,180,.9),
+    0 0 25px rgba(230,180,220,.6);
+}
+
+@keyframes rise{
+    0%{
+        transform:
+        translateY(0)
+        translateX(0)
+        scale(.3)
+        rotate(0deg);
+        opacity:0;
+    }
+
+    15%{opacity:1}
+
+    50%{
+        transform:
+        translateY(-50vh)
+        translateX(25px)
+        scale(1)
+        rotate(160deg);
+    }
+
+    100%{
+        transform:
+        translateY(-110vh)
+        translateX(-25px)
+        scale(.2)
+        rotate(360deg);
+        opacity:0;
+    }
+}
+
+@media(max-width:380px){
+
+    .container{
+        padding-top:80px;
+    }
+
+    .sun{
+        width:60px;
+        height:60px;
+        top:45px;
+    }
+
+    .icon{
+        font-size:42px;
+    }
+
+    .message,
+    .poem{
+        font-size:15.5px;
+        line-height:1.85;
+        padding:15px 11px;
+    }
+
+    button{
+        font-size:14px;
+        padding:10px 21px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="sun"></div>
+
+<div class="cloud cloud1">☁️</div>
+<div class="cloud cloud2">☁️</div>
+
+<div class="container">
+
+<!-- ================= PAGE 1 ================= -->
+
+<div id="page1" class="page">
+
+<div class="icon">🌅☕🤍</div>
+
+<h1>Good Morning Shin Shin 🌞</h1>
+
+<div class="message">
+
+မင်္ဂလာမနက်ခင်းလေးပါ
+Shin Shin ရေ… 🤍🌷<br><br>
+
+မနက်ခင်းနေရောင်လေးနဲ့အတူ
+ဒီနေ့တစ်နေ့လည်း
+စိတ်ချမ်းသာစွာ စတင်နိုင်ပါစေ။ 🌅<br><br>
+
+မနေ့က ဘယ်လောက်ပဲ
+ပင်ပန်းခဲ့ပါစေ
+ဒီနေ့ကတော့ အသစ်တစ်နေ့ပါ။ 🫧<br><br>
+
+မနက်နိုးလာတဲ့အချိန်မှာ
+စိတ်လေးပေါ့ပါးပြီး
+အပြုံးလေးနဲ့ နိုးလာနိုင်ပါစေ။ ☀️🤍<br><br>
+
+<span class="highlight">
+Shin Shin ဒီနေ့တစ်နေ့လုံး
+ကောင်းသောအရာလေးတွေနဲ့ပဲ
+တွေ့ဆုံနိုင်ပါစေ။ 🌸✨
+</span>
+
+</div>
+
+<button onclick="nextPage(2)">
+🌷 အားပေးစကားလေး
+</button>
+
+</div>
+
+
+<!-- ================= PAGE 2 ================= -->
+
+<div id="page2" class="page hidden">
+
+<div class="icon">🌸🫧🤍</div>
+
+<h2>🌷 Shin Shin အတွက် အားပေးစကား</h2>
+
+<div class="message">
+
+Shin Shin ရေ… 🤍<br><br>
+
+တစ်ခါတလေ
+ဘဝမှာ ကိုယ်မျှော်လင့်သလို
+အရာအားလုံး အဆင်ပြေမနေတဲ့နေ့တွေ
+ရှိတတ်တယ်နော်။ 🌿<br><br>
+
+အဲ့လိုနေ့တွေ ရောက်လာရင်
+ကိုယ့်ကိုယ်ကို အပြစ်မတင်နဲ့နော်။<br><br>
+
+ပင်ပန်းရင် ခဏနားပါ၊
+စိတ်ရှုပ်ရင် ခဏငြိမ်ပါ၊
+ပြီးရင် ဖြည်းဖြည်းချင်း
+ပြန်စလိုက်ပါ။ 🫧<br><br>
+
+<span class="highlight">
+တစ်နေ့တာလုံး အားမရှိသလို
+ခံစားရတဲ့အချိန်တောင်
+Shin Shin က အားနည်းနေတာမဟုတ်ဘူးနော်။ 🤍
+</span><br><br>
+
+လမ်းက ခက်ခဲရင်လည်း
+ခြေလှမ်းလေးတွေကို
+ဖြည်းဖြည်းချင်း ဆက်လှမ်းပါ။ 🌷<br><br>
+
+<span class="highlight">
+မနေ့က မအောင်မြင်ခဲ့တာက
+ဒီနေ့လည်း မအောင်မြင်ဘူးလို့
+မဆိုလိုပါဘူး။ ✨
+</span>
+
+</div>
+
+<button onclick="nextPage(3)">
+☀️ ဆုတောင်းစကား
+</button>
+
+</div>
+
+
+<!-- ================= PAGE 3 ================= -->
+
+<div id="page3" class="page hidden">
+
+<div class="icon">☀️🌷🕊️</div>
+
+<h2>🤍 Shin Shin အတွက် ဆုတောင်း</h2>
+
+<div class="poem">
+
+<span>မနက်ခင်းနေရောင်လေးလို</span>
+<span>Shin Shin ရဲ့နေ့ရက်တွေ</span>
+<span>နွေးထွေးတောက်ပပါစေ။ ☀️</span>
+
+<span>ဒီနေ့လုပ်သမျှအရာတိုင်း</span>
+<span>အဆင်ပြေချောမွေ့ပါစေ။ 🤍</span>
+
+<span>စိတ်ညစ်စရာတွေ နည်းပါးပြီး</span>
+<span>ပျော်ရွှင်စရာတွေ ပိုများပါစေ။ 🌷</span>
+
+<span>ကြိုးစားသမျှအရာတိုင်းမှာ</span>
+<span>ကောင်းတဲ့ရလဒ်လေးတွေ ရပါစေ။ ✨</span>
+
+<span>အခက်အခဲတွေ့လာတဲ့အခါ</span>
+<span>စိတ်မလျှော့ဘဲ</span>
+<span>ကျော်ဖြတ်နိုင်ပါစေ။ 🫧</span>
+
+<span>ပင်ပန်းလာတဲ့အခါ</span>
+<span>အနားယူနိုင်ပါစေ။</span>
+
+<span>ဝမ်းနည်းလာတဲ့အခါ</span>
+<span>ပြန်ပြုံးနိုင်မယ့်</span>
+<span>အကြောင်းလေးတွေ တွေ့ပါစေ။ 🌸</span>
+
+<span class="highlight">
+Shin Shin ရဲ့ ဆန္ဒကောင်းလေးတိုင်း<br>
+တဖြည်းဖြည်းနဲ့ ပြည့်စုံလာပါစေ။ 🤍✨
+</span>
+
+</div>
+
+<button onclick="nextPage(4)">
+🌈 မနက်ခင်းကဗျာ
+</button>
+
+</div>
+
+
+<!-- ================= PAGE 4 ================= -->
+
+<div id="page4" class="page hidden">
+
+<div class="icon">🌈🌅💐</div>
+
+<h2>💐 Shin Shin အတွက် မနက်ခင်းကဗျာ</h2>
+
+<div class="poem">
+
+<span>နေရောင်လေး ဖြာကျလာတဲ့</span>
+<span>မနက်ခင်းအချိန်လေးမှာ… 🌅</span>
+
+<span>မနေ့က အမောတွေကို</span>
+<span>လေပြေလေးနဲ့ လွှင့်ပစ်လိုက်ပါ။ 🍃</span>
+
+<span>မျက်နှာလေးမှာ အပြုံးထားပြီး</span>
+<span>နေ့သစ်လေးကို ကြိုဆိုပါ။ 🤍</span>
+
+<span>အိပ်မက်တွေရှိရင်</span>
+<span>မလျှော့ဘဲ ဆက်ကြိုးစားပါ။ ✨</span>
+
+<span>လမ်းမှာ အခက်အခဲရှိရင်လည်း</span>
+<span>ဖြည်းဖြည်းချင်း ဆက်လျှောက်ပါ။ 🌷</span>
+
+<span>မနက်ခင်းတိုင်းက</span>
+<span>အခွင့်အရေးအသစ်တစ်ခုပါ။</span>
+
+<span class="highlight">
+Shin Shin ရဲ့ ဒီနေ့လေးဟာ<br>
+မနေ့ကထက် ပိုကောင်းပါစေ။ 💗<br><br>
+
+အပြုံးလေးတွေ ပိုများပြီး<br>
+စိတ်ချမ်းသာမှုလေးတွေ ပိုရပါစေ။ 🤍✨
+</span>
+
+</div>
+
+<button onclick="nextPage(5)">
+🕊️ နောက်ဆုံးဆုတောင်း
+</button>
+
+</div>
+
+
+<!-- ================= PAGE 5 ================= -->
+
+<div id="page5" class="page hidden">
+
+<div class="icon">🌞🌸🕊️</div>
+
+<h1>🌷 Shin Shin အတွက်</h1>
+
+<div class="message">
+
+Shin Shin ရေ… 🤍<br><br>
+
+ဒီမနက်ခင်းလေးမှာ
+အများကြီးမပြောတော့ဘူးနော်။ 🫧<br><br>
+
+တစ်ခုပဲ ဆုတောင်းပေးချင်တယ်။<br><br>
+
+<span class="highlight">
+ဒီနေ့မှာ စိတ်ချမ်းသာပါစေ၊<br>
+အပြုံးလေးတွေ ပိုများပါစေ။ 🌷<br><br>
+
+လုပ်သမျှအရာတိုင်း အဆင်ပြေပါစေ၊<br>
+ကြိုးစားသမျှအရာတိုင်း
+အရာထင်ပါစေ။ ✨<br><br>
+
+ဘယ်လိုအခက်အခဲမျိုးပဲ
+တွေ့ရပါစေ
+အားမလျှော့ဘဲ ကျော်ဖြတ်နိုင်ပါစေ။ 🤍
+</span>
+
+<br><br>
+
+မနက်စာလေးလည်း စားနော်၊
+ရေလည်း သောက်ပါ။ ☕🌸<br><br>
+
+ကိုယ့်ကိုယ်ကိုလည်း
+ဂရုစိုက်ပါ။ 🫧<br><br>
+
+<span class="highlight">
+Good Morning ပါ Shin Shin ရေ… 🌞🤍<br><br>
+
+ဒီနေ့ဟာ
+Shin Shin အတွက်
+ကောင်းမွန်တဲ့နေ့လေးတစ်နေ့
+ဖြစ်ပါစေ။ 🌷✨
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+
+<script>
+
+function createFloating(){
+
+    const item =
+        document.createElement("div");
+
+    item.className="floating";
+
+    const symbols=[
+        "✦",
+        "✧",
+        "⋆",
+        "˚",
+        "⊹",
+        "₊˚",
+        "❋",
+        "✿",
+        "𖤓",
+        "☀",
+        "♡",
+        "🌸"
+    ];
+
+    item.innerHTML =
+        symbols[
+            Math.floor(
+                Math.random()*symbols.length
+            )
+        ];
+
+    item.style.left =
+        Math.random()*100+"vw";
+
+    item.style.fontSize =
+        (10+Math.random()*20)+"px";
+
+    item.style.animationDuration =
+        (7+Math.random()*8)+"s";
+
+    item.style.opacity =
+        .35+Math.random()*.6;
+
+    document.body.appendChild(item);
+
+    setTimeout(()=>{
+        item.remove();
+    },15000);
+}
+
+setInterval(createFloating,650);
+
+
+function nextPage(pageNumber){
+
+    document
+    .querySelectorAll(".page")
+    .forEach(page=>{
+        page.classList.add("hidden");
+    });
+
+    const next =
+        document.getElementById(
+            "page"+pageNumber
+        );
+
+    if(next){
+
+        next.classList.remove("hidden");
+
+        window.scrollTo({
+            top:0,
+            behavior:"smooth"
+        });
+    }
+}
+
+</script>
+
+</body>
+  </html>
